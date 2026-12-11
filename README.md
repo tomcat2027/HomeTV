@@ -4,7 +4,7 @@
 
 A lightweight native launcher for Android TV and Google TV. Browse with the remote and keep your favorite apps and wallpaper on the home screen.
 
-**[官网下载 / Official download](https://tv.enlibb.cn/#download)** · [简体中文](#中文) · [English](#english)
+**[官网下载 / Official download](https://tv.enlibb.cn/#download)** · [讨论区 / Discussions](https://github.com/tomcat2027/HomeTV/discussions) · [简体中文](#中文) · [English](#english)
 
 ## 界面预览 / Preview
 
@@ -52,7 +52,7 @@ HomeTV 0.9.2 模拟器实录 / Emulator recording · **[▶ 播放 1440p / Play 
 
 HomeTV 无广告。首次设置时可取消勾选「共享使用统计」。之后可在「关于 HomeTV → 隐私与数据」更改选择并查看应用隐私政策。[官网隐私说明](https://tv.enlibb.cn/privacy)
 
-问题反馈、功能建议和使用交流请到 [GitHub Issues](https://github.com/tomcat2027/HomeTV/issues)。反馈时请附 HomeTV 版本、电视或盒子型号、系统版本和复现步骤。Gitee 仓库（`tomcat2027/home-tv`）仅作国内下载镜像。
+问题反馈和功能建议请到 [GitHub Issues](https://github.com/tomcat2027/HomeTV/issues)。反馈时请附 HomeTV 版本、电视或盒子型号、系统版本和复现步骤。提问和交流使用经验请到 [GitHub Discussions](https://github.com/tomcat2027/HomeTV/discussions)。Gitee 仓库（`tomcat2027/home-tv`）仅作国内下载镜像。
 
 ## English
 
@@ -88,7 +88,7 @@ In HomeTV, open Settings → TV settings → Set as default home. If you install
 
 HomeTV is ad-free. You can uncheck Share usage statistics during setup. You can change that choice and read the app’s privacy policy under About HomeTV → Privacy & data. [Website privacy notice](https://tv.enlibb.cn/privacy)
 
-Report bugs, request features and share tips on [GitHub Issues](https://github.com/tomcat2027/HomeTV/issues). For bug reports, include the HomeTV version, device model, Android TV version and steps to reproduce. Gitee is a download mirror only.
+Report bugs and request features on [GitHub Issues](https://github.com/tomcat2027/HomeTV/issues). For bug reports, include the HomeTV version, device model, Android TV version and steps to reproduce. Ask questions and share tips in [GitHub Discussions](https://github.com/tomcat2027/HomeTV/discussions). Gitee is a download mirror only.
 
 ## ADB 设置默认桌面 / Set default home with ADB
 
@@ -105,5 +105,3 @@ adb shell cmd package set-home-activity --user <user> cn.hometv.launcher/.MainAc
 > 本仓库提供 HomeTV APK 发布与使用说明，不包含源代码。
 >
 > This repository hosts HomeTV APK releases and usage instructions. It does not contain source code.
-
-<!-- Use the Discussions URL when the public repository enables Discussions: https://github.com/tomcat2027/HomeTV/discussions -->
