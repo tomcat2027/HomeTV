@@ -1,0 +1,77 @@
+name: Bug 报告 / Bug report
+description: 反馈 HomeTV 使用中遇到的问题；本仓库仅负责 APK 发布与使用反馈，不包含源代码。
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 提交前请先确认 / Before you submit
+
+        - 已搜索 [Issues](https://github.com/tomcat2027/HomeTV/issues) 与 [Discussions](https://github.com/tomcat2027/HomeTV/discussions)，确认该问题尚未被报告。
+        - 本仓库只负责 HomeTV 的 APK 发布与使用反馈，**不包含源代码**。
+        - 请勿上传任何个人信息：设备序列号、IP 地址、账号、联系方式等一律不要填写。
+
+  - type: input
+    id: app_version
+    attributes:
+      label: HomeTV 版本号 / HomeTV version
+      description: 在应用内「设置 → 关于」中查看，例如 0.9.6 (222)。
+      placeholder: "0.9.6 (222)"
+    validations:
+      required: true
+
+  - type: input
+    id: device_model
+    attributes:
+      label: 电视或盒子型号 / TV or box model
+      description: 请填写完整型号，例如品牌 + 型号。
+      placeholder: "例如：Sony KD-65X8500F"
+    validations:
+      required: true
+
+  - type: input
+    id: android_version
+    attributes:
+      label: Android TV 系统版本 / Android TV version
+      description: 可在电视的「设置 → 关于」中查看，例如 Android 9 / API 28。
+      placeholder: "Android 9 / API 28"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 问题分类 / Problem category
+      description: 选择最接近的一类，便于分类排查。
+      options:
+        - 动态壁纸 / 视频播放 (wallpaper / video playback)
+        - 玻璃视觉效果 (glass visual effects)
+        - 桌面切换 / 按键导航 (home switching / D-pad navigation)
+        - 手机上传 / 壁纸管理 (phone upload / wallpaper management)
+        - 闪退 / ANR (crash / ANR)
+        - 其他 (other)
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤与实际表现 / Steps to reproduce and observed behavior
+      description: 请按顺序写出操作步骤，并说明期望结果与实际结果。
+      placeholder: |
+        1. 打开 HomeTV，进入……
+        2. 按遥控器方向键……
+        3. 期望：……
+        4. 实际：……
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostic
+    attributes:
+      label: 录屏或诊断日志（可选）/ Screen recording or diagnostic log (optional)
+      description: 如方便，请提供一段简短录屏或照片，以及应用内导出的诊断日志。**请勿粘贴任何个人信息**：设备序列号、IP 地址、账号、联系方式及私人内容一律不要填写。
+      placeholder: 可在此粘贴已脱敏的日志，或说明录屏的操作路径。
+    validations:
+      required: false
